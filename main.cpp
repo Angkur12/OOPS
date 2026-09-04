@@ -12,21 +12,21 @@ class employee {
     cout<<"Company - "<< Company <<endl;
     cout<<"Age - "<< Age <<endl;
   }
+
+  employee(string name, string company, int age) {
+    Name = name;
+    Company = company;
+    Age = age;
+  }
 };
 
 int main()  {
-  employee emp;
-  emp.Name = "Angkur";
-  emp.Company = "NotYet";
-  emp.Age = 23;
+  employee emp = employee("Angkur", "NotYet", 23);
   emp.IntroduceYourself();
 
-  employee emp2;
-  emp2.Name = "Anik";
-  emp2.Company = "bigbite";
-  emp2.Age = 16;
+  employee emp2 = employee("friend", "Amazon", 37);
   emp2.IntroduceYourself();
 
-  //for 100 employee , we need write hundred times like this. now we will solve it using constructor
+// now we will solve it using constructor
 }  
 
