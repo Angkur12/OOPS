@@ -1,1 +1,4 @@
 *.exe
+
+# Ignore Java compiled class files
+*.class
