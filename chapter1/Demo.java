@@ -18,9 +18,11 @@ public class Demo {
     // c2.drive();
     // c3.drive();
 
-    Student s1 = new Student();
-    s1.name = "Angkur";
-    s1.study();
+    Student s1 = new Student("Angkur", 20);
+    //s1.student("Angkur", 20);
+
+    // s1.name = "Angkur";
+    // s1.study();
   }
 }
 
@@ -46,8 +48,15 @@ class Student {
   static int count;
   final int id = 1001;
 
+  Student(String name, int age) {
+    this.name = name;
+    this.age = age;
+    System.out.println("Student name: " + name + ", age: " + age);
+  }
+
   void study() {
-    System.out.println(name + " is studying");
+    //System.out.println(name + " is studying");
   }
 }
 
+// constructors
